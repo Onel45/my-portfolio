@@ -44,8 +44,8 @@ export default function About() {
               I’m <strong>Oleyo Nelson</strong>, a Computer Science student with a passion for technology and
               creativity. I enjoy building practical digital experiences and finding new ways to solve problems.</p>
             <p className={'about-copy tab-panel' + (tab === 'ath' ? ' active' : '')} role="tabpanel" id="p-ath" aria-labelledby="t-ath" hidden={tab !== 'ath'}>
-              Away from the screen, <strong>basketball</strong> keeps me disciplined, competitive, and
-              team focused. The court taught me to show up, trust the team, and keep improving.</p>
+              Away from the screen, I play <strong>professional basketball</strong> for the University of Kigali men’s
+              team in the Rwanda Versity League and D2. The court taught me to show up, trust the team, and keep improving.</p>
             <p className={'about-copy tab-panel' + (tab === 'lrn' ? ' active' : '')} role="tabpanel" id="p-lrn" aria-labelledby="t-lrn" hidden={tab !== 'lrn'}>
               I enjoy <strong>learning how things work</strong>. Every project, community and experiment is
               another step toward the next level.</p>

@@ -828,7 +828,7 @@
 
         .work-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr));
             gap: 22px;
         }
 
@@ -2551,4 +2551,472 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
     .ss-slide { transition: none; }
     .project .ss-slide img, .project .ss-slide.on img { transform: none; transition: none; }
+}
+
+/* Case study button on the work cards */
+.work-card {
+    cursor: pointer;
+}
+
+.work-more {
+    margin-top: auto;
+    align-self: flex-start;
+    padding: 12px 0 0;
+    border: 0;
+    background: none;
+    color: var(--accent);
+    font-weight: 800;
+    font-size: .72rem;
+    letter-spacing: .06em;
+    cursor: pointer;
+}
+
+.work-card .tags {
+    margin-bottom: 22px;
+}
+
+.work-more span {
+    display: inline-block;
+    transition: transform .3s;
+}
+
+.work-card:hover .work-more span,
+.work-more:hover span {
+    transform: translate(3px, -3px);
+}
+
+.work-more:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+/* Search button in the nav */
+.nav-search kbd {
+    font-family: "DM Mono", monospace;
+    font-size: .6rem;
+    letter-spacing: .04em;
+    padding: 2px 6px;
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 4px;
+    opacity: .8;
+}
+
+.nav-search:hover kbd {
+    border-color: rgba(11, 21, 18, .4);
+}
+
+@media (hover: none) {
+    .nav-search kbd { display: none; }
+}
+
+@media (max-width: 620px) {
+    .nav-search .ns-text,
+    .nav-search kbd { display: none; }
+    .nav-search { padding: 0 14px; }
+}
+
+/* Case study page */
+.cs {
+    position: fixed;
+    inset: 0;
+    z-index: 270;
+    background: #0b1512;
+    color: white;
+    overflow-y: auto;
+    overflow-x: hidden;
+    visibility: hidden;
+    clip-path: circle(0% at var(--ox, 50%) var(--oy, 50%));
+    transition: clip-path .8s cubic-bezier(.77, 0, .18, 1), visibility 0s .8s;
+}
+
+.cs.open {
+    visibility: visible;
+    clip-path: circle(150% at var(--ox, 50%) var(--oy, 50%));
+    transition: clip-path .8s cubic-bezier(.77, 0, .18, 1), visibility 0s;
+}
+
+.cs-inner {
+    min-height: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: calc(24px + var(--sat)) calc(4.5vw + var(--sar)) calc(40px + var(--sab)) calc(4.5vw + var(--sal));
+}
+
+.cs-kicker {
+    margin-top: clamp(40px, 8vh, 90px);
+    color: var(--csa);
+    font-size: .7rem;
+}
+
+.cs-title {
+    margin-top: 18px;
+    display: grid;
+    font-size: clamp(3.4rem, 12vw, 10.5rem);
+    font-weight: 800;
+    line-height: .88;
+    letter-spacing: -.09em;
+}
+
+.cs-title span {
+    display: block;
+    will-change: transform;
+}
+
+.cs-l1 {
+    color: var(--csa);
+    transform: translateX(calc(var(--p, 0) * -.12px));
+}
+
+.cs-l2 {
+    color: transparent;
+    -webkit-text-stroke: 2px rgba(255, 255, 255, .86);
+    transform: translateX(calc(var(--p, 0) * .12px));
+}
+
+.cs-summary {
+    max-width: 680px;
+    margin-top: 34px;
+    color: #d3e2db;
+    font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+    line-height: 1.7;
+}
+
+.cs-meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 44px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, .18);
+}
+
+.cs-meta dt {
+    color: #8da198;
+    font-size: .6rem;
+}
+
+.cs-meta dd {
+    margin-top: 8px;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.cs-cols {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 8%;
+    margin-top: clamp(56px, 9vh, 100px);
+}
+
+.cs h3 {
+    font-size: 1.6rem;
+    letter-spacing: -.05em;
+}
+
+.cs-problem p {
+    margin-top: 18px;
+    color: #b7c7bf;
+    line-height: 1.9;
+    font-size: .98rem;
+}
+
+.cs-features ul {
+    list-style: none;
+    margin-top: 12px;
+}
+
+.cs-features li {
+    display: grid;
+    gap: 6px;
+    padding: 20px 0 20px 20px;
+    border-top: 1px solid rgba(255, 255, 255, .14);
+    position: relative;
+}
+
+.cs-features li:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, .14);
+}
+
+.cs-features li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 26px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--csa);
+}
+
+.cs-features strong {
+    font-size: 1.05rem;
+    letter-spacing: -.02em;
+}
+
+.cs-features span {
+    color: #b7c7bf;
+    font-size: .9rem;
+    line-height: 1.7;
+}
+
+.cs-foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 22px;
+    margin-top: clamp(44px, 7vh, 80px);
+}
+
+.cs .tags {
+    margin-top: 0;
+}
+
+.cs .tags span {
+    border-color: rgba(255, 255, 255, .28);
+    color: #c9d9d0;
+}
+
+.cs-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cs .cta {
+    display: inline-block;
+    padding: 16px 22px;
+    border: 1px solid var(--csa);
+    color: white;
+    font-weight: 800;
+    font-size: .75rem;
+    white-space: nowrap;
+    transition: background .25s, color .25s;
+}
+
+.cs .cta:hover {
+    background: var(--csa);
+    color: #0b1512;
+}
+
+.cs-next {
+    display: block;
+    width: 100%;
+    margin-top: clamp(60px, 10vh, 110px);
+    padding: 36px 0 20px;
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, .2);
+    background: none;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+}
+
+.cs-next span {
+    display: block;
+    color: #8da198;
+    font-size: .65rem;
+}
+
+.cs-next strong {
+    display: block;
+    margin-top: 12px;
+    font-size: clamp(1.8rem, 5.5vw, 4.4rem);
+    letter-spacing: -.07em;
+    line-height: 1;
+    transition: color .3s;
+}
+
+.cs-next i {
+    display: inline-block;
+    font-style: normal;
+    color: var(--csa);
+    transition: transform .35s;
+}
+
+.cs-next:hover strong {
+    color: var(--csa);
+}
+
+.cs-next:hover i {
+    transform: translateX(10px);
+}
+
+.cs-next:focus-visible,
+.cs .cta:focus-visible {
+    outline: 2px solid var(--csa);
+    outline-offset: 4px;
+}
+
+@media (max-width: 850px) {
+    .cs-cols { grid-template-columns: 1fr; gap: 48px; }
+    .cs-meta { grid-template-columns: 1fr; gap: 0; }
+    .cs-meta div { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid rgba(255, 255, 255, .1); }
+    .cs-meta dd { margin-top: 0; text-align: right; font-size: .9rem; }
+}
+
+/* Search palette */
+.palette {
+    position: fixed;
+    inset: 0;
+    z-index: 340;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: calc(12vh + var(--sat)) 14px 14px;
+    background: rgba(4, 10, 8, .62);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .25s, visibility 0s .25s;
+}
+
+.palette.open {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity .25s, visibility 0s;
+}
+
+.palette-box {
+    width: min(640px, 100%);
+    background: #0f1f1a;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, .16);
+    border-radius: 16px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .6);
+    overflow: hidden;
+    transform: translateY(-12px) scale(.98);
+    transition: transform .3s cubic-bezier(.2, .8, .2, 1);
+}
+
+.palette.open .palette-box {
+    transform: none;
+}
+
+.palette-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 14px 6px 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, .12);
+    color: var(--accent);
+}
+
+.palette-search input {
+    flex: 1;
+    min-width: 0;
+    height: 52px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: white;
+    font: inherit;
+    font-size: 1rem;
+}
+
+.palette-search input::placeholder {
+    color: #7f948a;
+}
+
+.palette-x {
+    padding: 5px 8px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 6px;
+    background: none;
+    color: #b7c7bf;
+    font-size: .58rem;
+    cursor: pointer;
+}
+
+.palette-list {
+    list-style: none;
+    max-height: min(52vh, 420px);
+    overflow-y: auto;
+    padding: 6px 8px 8px;
+}
+
+.palette-group {
+    padding: 12px 12px 5px;
+    color: #7f948a;
+    font-size: .58rem;
+}
+
+.palette-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: .95rem;
+}
+
+.palette-item.on {
+    background: rgba(61, 220, 151, .15);
+}
+
+.palette-item em {
+    font-style: normal;
+    color: #8da198;
+    font-size: .58rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 48%;
+}
+
+.palette-empty {
+    padding: 26px 14px;
+    color: #9fb2a9;
+    font-size: .9rem;
+}
+
+.palette-foot {
+    display: flex;
+    gap: 18px;
+    padding: 11px 18px;
+    border-top: 1px solid rgba(255, 255, 255, .12);
+    color: #7f948a;
+    font-size: .58rem;
+}
+
+@media (hover: none) {
+    .palette-foot span { display: none; }
+    .palette-foot:empty { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cs, .cs.open, .palette, .palette-box { transition-duration: .01ms; }
+    .cs-l1, .cs-l2 { transform: none; }
+}
+
+/* Case study on a dual screen: text on the first screen, the lists continue on the second */
+@media (horizontal-viewport-segments: 2) {
+    .cs-inner {
+        padding-inline: var(--pad);
+        max-width: none;
+    }
+
+    .cs-kicker, .cs-title, .cs-summary, .cs-meta {
+        max-width: calc(var(--seg0) - 2 * var(--pad));
+    }
+
+    .cs-title { font-size: clamp(3.4rem, 9vw, 7rem); }
+    .cs-cols { grid-template-columns: 1fr 1fr; column-gap: calc(var(--hinge) + 2 * var(--pad)); }
+    .cs-meta { grid-template-columns: 1fr; gap: 0; }
+    .cs-meta div { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid rgba(255, 255, 255, .1); }
+    .cs-meta dd { margin-top: 0; text-align: right; }
+    .palette-box { margin-left: calc((var(--seg0) - min(640px, var(--seg0) - 28px)) / 2 - 14px); width: min(640px, calc(var(--seg0) - 28px)); }
+}
+
+.bb-line {
+    max-width: 560px;
+    margin-top: 22px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.6;
+    color: rgba(11, 21, 18, .85);
 }

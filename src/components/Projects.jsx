@@ -15,7 +15,7 @@ function TagLink({ text, href, ext }) {
   return <a href={href} {...(ext ? { target: '_blank', rel: 'noopener' } : {})}>{text}</a>;
 }
 
-export default function Projects() {
+export default function Projects({ onOpenStudy }) {
   return (
     <section className="section projects" id="projects">
       <div className="wrap">
@@ -62,7 +62,8 @@ export default function Projects() {
           <div className="swipe-hint mono" style={{ marginTop: 0 }}>SWIPE SIDEWAYS</div>
           <div className="work-grid">
             {work.map((w) => (
-              <article className="work-card" key={w.title} data-cursor={w.link && w.link.ext ? 'OPEN' : undefined}>
+              <article className="work-card" key={w.title} data-cursor="READ"
+                onClick={(e) => { if (!e.target.closest('a,button')) onOpenStudy(w.slug, e); }}>
                 <h4>{w.title}</h4>
                 <p>{w.text}</p>
                 <ul>{w.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
@@ -70,6 +71,9 @@ export default function Projects() {
                   {w.tags.map((t) => <span key={t}>{t}</span>)}
                   {w.link && <TagLink {...w.link} />}
                 </div>
+                <button type="button" className="work-more" data-cursor="READ" onClick={(e) => onOpenStudy(w.slug, e)}>
+                  READ THE CASE STUDY <span aria-hidden="true">↗</span>
+                </button>
               </article>
             ))}
           </div>

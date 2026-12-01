@@ -7,7 +7,7 @@ export const skills = [
   { title: 'Web Experiences', text: 'Exploring clean interfaces, responsive layouts, and interactive websites.' },
   { title: 'UI/UX Design', text: 'Designing clear, intuitive interfaces and experiences that feel good to use.' },
   { title: 'Problem Solving', text: 'Breaking big challenges into smaller, practical steps.' },
-  { title: 'Basketball', text: 'Discipline, teamwork, resilience, and a constant drive to get better.', gallery: true },
+  { title: 'Basketball', text: 'Playing professionally for the University of Kigali men’s team in the Rwanda Versity League and D2.', gallery: true },
 ];
 
 export const languages = [
@@ -33,6 +33,7 @@ export const playgroundTags = [
 
 export const work = [
   {
+    slug: 'tcc',
     title: 'The Canadian Chef (TCC) App',
     text: "A mobile first food ordering app I designed for the restaurant The Canadian Chef, inspired by kfc.rw and built around the restaurant's real menus and price lists.",
     bullets: [
@@ -44,6 +45,18 @@ export const work = [
     tags: ['JAVASCRIPT', 'HTML', 'CSS'],
   },
   {
+    slug: 'sobanukirwa',
+    title: 'Sobanukirwa',
+    text: 'An open source, mobile first web app that explains Rwandan legal and administrative documents in plain language, in Kinyarwanda, English or French. Built for Hacktoberfest Hack Day Kigali 2026.',
+    bullets: [
+      'Explains a document in the language you choose',
+      'Two one tap demo documents: a lease and a tax letter',
+      'Installable on a phone like an app',
+    ],
+    tags: ['HACK DAY', 'OPEN SOURCE', 'NEXT.JS'],
+  },
+  {
+    slug: 'muraho',
     title: 'Muraho Live',
     text: 'A real time bilingual (English and Kinyarwanda) voice interface for everyday situations in Kigali, like hailing a moto taxi, bargaining at Kimironko market and paying with MTN MoMo. I built it during a hackathon.',
     bullets: [
@@ -55,6 +68,7 @@ export const work = [
     link: { text: 'OPEN MURAHO LIVE ↗', href: 'https://muraho-live.apps.thalesops.com/', ext: true },
   },
   {
+    slug: 'portfolio',
     title: 'This Portfolio',
     text: "The site you're on: a responsive, animated personal portfolio I designed and coded by hand, with safe area support for modern phones.",
     bullets: [
@@ -70,7 +84,7 @@ export const work = [
 // LinkedIn and GitHub still point to the generic home pages: replace with your profile URLs.
 export const contacts = [
   { label: 'Email me', sub: 'oleyonelson88@gmail.com', href: 'mailto:oleyonelson88@gmail.com', aria: 'Email', icon: 'email' },
-  { label: 'WhatsApp', sub: '+211 927 671 652', href: 'https://wa.me/211927671652', aria: 'WhatsApp', icon: 'whatsapp', ext: true, wa: true },
+  { label: 'WhatsApp', sub: '+250 796 696 874', href: 'https://wa.me/250796696874', aria: 'WhatsApp', icon: 'whatsapp', ext: true, wa: true },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/', aria: 'LinkedIn', icon: 'linkedin', ext: true },
   { label: 'GitHub', href: 'https://github.com/', aria: 'GitHub', icon: 'github', ext: true },
   { label: 'Instagram', sub: '@showtimeyeyo', href: 'https://www.instagram.com/showtimeyeyo/?utm_source=ig_web_button_share_sheet', aria: 'Instagram', icon: 'instagram', ext: true },
@@ -87,3 +101,80 @@ export const gallery = [
   { file: 4, caption: 'Bench erupts', alt: 'Teammates celebrate on the bench during a game' },
   { file: 5, caption: 'Game face', alt: 'A player in a grey ASK jersey is filmed close up after a game' },
 ];
+
+// Case studies: opened from the work cards and the Ctrl K search.
+// Add screenshots later by extending a study with more fields; the page reads only what is here.
+export const caseStudies = {
+  tcc: {
+    slug: 'tcc',
+    kicker: 'App design · Food ordering',
+    titleLines: ['THE CANADIAN', 'CHEF.'],
+    accent: '#ff5a4f',
+    meta: [['Role', 'Designer and developer'], ['Type', 'Food ordering app'], ['For', 'The Canadian Chef restaurant']],
+    summary: "A mobile first ordering app for the restaurant The Canadian Chef (TCC), built around the restaurant's real menus, price lists and brand colours.",
+    problem: 'The restaurant serves fried chicken meals, burgers, shawarma and family buckets around the clock, with free delivery. I wanted ordering to feel as quick and clear as the big food apps, using the real menu instead of placeholder dishes.',
+    features: [
+      { t: 'Easy menu browsing', d: 'Category chips, search and filters so a hungry customer finds a meal in a few taps.' },
+      { t: 'Clear item pages', d: 'Each dish has its own page with a quantity stepper and an Add to Cart button.' },
+      { t: 'Mobile money checkout', d: 'Payment goes through mobile money to the same number as the restaurant order line.' },
+      { t: 'Kitchen screen', d: 'A separate screen for the kitchen that shows incoming orders as they arrive.' },
+      { t: "The restaurant's own look", d: 'Black, red and yellow from the real posters, with the Good Food Good Mood tagline.' },
+    ],
+    stack: ['JAVASCRIPT', 'HTML', 'CSS'],
+    links: [],
+  },
+  sobanukirwa: {
+    slug: 'sobanukirwa',
+    kicker: 'Hack Day · Open source',
+    titleLines: ['SOBANUKIRWA.'],
+    accent: '#6ea8ff',
+    meta: [['Role', 'Designer and developer'], ['Type', 'Web app (PWA)'], ['Event', 'Hacktoberfest Hack Day Kigali 2026']],
+    summary: 'An open source, mobile first web app that explains Rwandan legal and administrative documents in plain language, in Kinyarwanda, English or French.',
+    problem: 'Leases, tax letters and official notices are written in dense language that many people struggle to follow, and a misunderstood document can be costly. The idea: point at a document and get a clear explanation in the language you are most comfortable with.',
+    features: [
+      { t: 'Three languages', d: 'Explanations in Kinyarwanda, English or French, chosen by the reader.' },
+      { t: 'Plain language answers', d: 'What the document says and what it asks of you, without legal jargon.' },
+      { t: 'One tap demos', d: 'Two ready examples, a lease and a tax letter from the revenue authority, so anyone can try it at once.' },
+      { t: 'Private by design', d: 'Built so documents are not kept after they are explained.' },
+      { t: 'Installable', d: 'Works like an app on a phone and is open source under the MIT licence.' },
+    ],
+    stack: ['NEXT.JS', 'TAILWIND', 'AI', 'PWA'],
+    links: [],
+  },
+  muraho: {
+    slug: 'muraho',
+    kicker: 'Hackathon · Voice',
+    titleLines: ['MURAHO', 'LIVE.'],
+    accent: '#3ddc97',
+    meta: [['Role', 'Developer'], ['Type', 'Voice interface'], ['Built at', 'A hackathon']],
+    summary: 'A real time bilingual voice interface, English and Kinyarwanda, for everyday situations in Kigali.',
+    problem: 'Daily life in Kigali moves fast: hailing a moto taxi, bargaining at Kimironko market, paying with MTN MoMo. Textbook translations miss how people actually speak on the street, so I built a translator that sounds like the street.',
+    features: [
+      { t: 'Kigali Street Translator', d: 'Type an English phrase and get a street style Kinyarwanda translation with live pronunciation.' },
+      { t: 'Ready made phrases', d: 'Common moments covered: moto rides, market prices and mobile payments.' },
+      { t: 'Respects privacy', d: 'It transcribes only while active, and personal audio is not stored.' },
+    ],
+    stack: ['HACKATHON', 'KINYARWANDA', 'VOICE'],
+    links: [{ text: 'OPEN MURAHO LIVE ↗', href: 'https://muraho-live.apps.thalesops.com/', ext: true }],
+  },
+  portfolio: {
+    slug: 'portfolio',
+    kicker: 'Personal project · Web',
+    titleLines: ['THIS', 'PORTFOLIO.'],
+    accent: '#3ddc97',
+    meta: [['Role', 'Designer and developer'], ['Type', 'Personal website'], ['Made with', 'React']],
+    summary: 'The site you are on: a responsive, animated personal portfolio that I designed and coded myself.',
+    problem: 'A portfolio should feel like the person behind it. I wanted mine to be fast, to work on every device, from small phones to foldables, and to have some personality.',
+    features: [
+      { t: 'Every device', d: 'Works on phones, tablets, desktops, phones with a notch and foldables, with sideways swipe rows on small screens.' },
+      { t: 'Motion with care', d: 'Scroll animations and an interactive About section, and everything calms down for people who prefer less motion.' },
+      { t: 'Basketball gallery', d: 'A full screen photo page that opens from the basketball section.' },
+      { t: 'Find anything fast', d: 'A Ctrl K search that jumps to any section, opens a project or starts a message.' },
+      { t: 'Local fonts', d: 'The fonts are bundled with the site, so nothing loads from outside.' },
+    ],
+    stack: ['REACT', 'VITE', 'JAVASCRIPT', 'CSS'],
+    links: [{ text: 'GET IN TOUCH ↗', href: '#contact' }],
+  },
+};
+
+export const caseOrder = ['tcc', 'sobanukirwa', 'muraho', 'portfolio'];
