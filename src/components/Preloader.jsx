@@ -7,11 +7,14 @@ const C = 2 * Math.PI * 44;
 export default function Preloader({ onDone }) {
   const [pct, setPct] = useState(0);
   const [leaving, setLeaving] = useState(false);
-  const [gone, setGone] = useState(false);
+  const seen = (() => { try { return sessionStorage.getItem('pre') === '1'; } catch (e) { return false; } })();
+  const [gone, setGone] = useState(seen);
 
   useEffect(() => {
+    if (seen) { onDone(); return undefined; }
+    try { sessionStorage.setItem('pre', '1'); } catch (e) { /* storage blocked: the intro just plays again next time */ }
     document.documentElement.style.overflow = 'hidden';
-    const total = reduceMotion ? 250 : 1800;
+    const total = reduceMotion ? 250 : 1100;
     const start = performance.now();
     let raf, timer;
     const step = (now) => {
@@ -20,7 +23,7 @@ export default function Preloader({ onDone }) {
       if (p < 1) raf = requestAnimationFrame(step);
       else {
         setLeaving(true);
-        timer = setTimeout(() => { setGone(true); document.documentElement.style.overflow = ''; onDone(); }, reduceMotion ? 50 : 750);
+        timer = setTimeout(() => { setGone(true); document.documentElement.style.overflow = ''; onDone(); }, reduceMotion ? 50 : 600);
       }
     };
     raf = requestAnimationFrame(step);

@@ -13,7 +13,7 @@ export default function Contact() {
           <div className="contact-meta"><span>OLEYO NELSON</span><span>AVAILABLE FOR CONNECTIONS</span></div>
         </Reveal>
         <Reveal>
-          {contacts.map((c) => (
+          {contacts.filter((c) => c.href).map((c) => (
             <a key={c.label} className="contact-link" href={c.href} aria-label={c.aria} data-cursor="GO"
               {...(c.ext ? { target: '_blank', rel: 'noopener' } : {})}>
               <svg className={'ico' + (c.wa ? ' ico-wa' : '')} viewBox="0 0 24 24" aria-hidden="true">

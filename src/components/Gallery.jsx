@@ -45,6 +45,7 @@ export default function Gallery({ open, origin, onClose }) {
     <>
       <div ref={root} className={'gallery' + (open ? ' open' : '')} role="dialog" aria-modal="true" aria-label="Basketball photos"
         aria-hidden={!open} style={{ '--ox': origin.x + 'px', '--oy': origin.y + 'px' }} onScroll={onScroll}>
+        {everOpened && (
         <div className="gallery-inner">
           <div className="gallery-top">
             <span className="brand">OLEYO NELSON</span>
@@ -76,6 +77,7 @@ export default function Gallery({ open, origin, onClose }) {
             <button className="cta" type="button" onClick={onClose}>BACK TO PORTFOLIO ↗</button>
           </Reveal>
         </div>
+        )}
       </div>
 
       {current && (

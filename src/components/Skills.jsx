@@ -34,8 +34,8 @@ export default function Skills({ onOpenGallery }) {
         <div className="swipe-hint mono">SWIPE SIDEWAYS</div>
         <div className="skill-grid">
           {skills.map((s2) => (s2.gallery ? (
-            <Reveal as="article" className="skill is-link" key={s2.title} role="button" tabIndex={0}
-              data-cursor="VIEW" aria-label="Basketball: open the photo gallery"
+            <Reveal as="div" className="skill is-link" key={s2.title} role="button" tabIndex={0}
+              data-cursor="VIEW"
               onClick={onOpenGallery}
               onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onOpenGallery(e); } }}>
               <h3>{s2.title}</h3>

@@ -7,6 +7,8 @@ export default function CaseStudy({ open, slug, origin, onClose, onNavigate }) {
   const root = useRef(null);
   const closeBtn = useRef(null);
   const [shown, setShown] = useState(slug || caseOrder[0]);
+  const [ever, setEver] = useState(false);
+  useEffect(() => { if (open) setEver(true); }, [open]);
 
   // keep the last project on screen while the panel closes
   useEffect(() => { if (slug) setShown(slug); }, [slug]);
@@ -34,6 +36,7 @@ export default function CaseStudy({ open, slug, origin, onClose, onNavigate }) {
   return (
     <div ref={root} className={'cs' + (open ? ' open' : '')} role="dialog" aria-modal="true" aria-label={'Case study: ' + s.titleLines.join(' ')}
       aria-hidden={!open} style={{ '--ox': origin.x + 'px', '--oy': origin.y + 'px', '--csa': s.accent }} onScroll={onScroll}>
+      {ever && (
       <div className="cs-inner">
         <div className="gallery-top">
           <span className="brand">OLEYO NELSON</span>
@@ -86,6 +89,7 @@ export default function CaseStudy({ open, slug, origin, onClose, onNavigate }) {
           <strong>{next.titleLines.join(' ')} <i aria-hidden="true">→</i></strong>
         </button>
       </div>
+      )}
     </div>
   );
 }

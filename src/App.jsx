@@ -10,7 +10,9 @@ import Basketball from './components/Basketball.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import Gallery from './components/Gallery.jsx';
+import Timeline from './components/Timeline.jsx';
 import CaseStudy from './components/CaseStudy.jsx';
+import { caseStudies } from './data.js';
 import CommandPalette from './components/CommandPalette.jsx';
 
 export default function App() {
@@ -38,6 +40,7 @@ export default function App() {
     const r = el ? el.getBoundingClientRect() : null;
     const fromPointer = e && (e.clientX || e.clientY);
     trigger.current = el;
+    try { history.replaceState(null, '', '#case-' + slug); } catch (e) { /* address bar stays as it is */ }
     setStudy({
       open: true, slug,
       x: fromPointer ? e.clientX : r ? r.left + r.width / 2 : window.innerWidth / 2,
@@ -46,9 +49,24 @@ export default function App() {
   }, []);
   const closeStudy = useCallback(() => {
     setStudy((s) => ({ ...s, open: false }));
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* ignore */ }
     setTimeout(() => trigger.current && trigger.current.focus && trigger.current.focus(), 50);
   }, []);
-  const navigateStudy = useCallback((slug) => setStudy((s) => ({ ...s, slug })), []);
+  const navigateStudy = useCallback((slug) => {
+    try { history.replaceState(null, '', '#case-' + slug); } catch (e) { /* ignore */ }
+    setStudy((s) => ({ ...s, slug }));
+  }, []);
+
+  // a link like /#case-muraho opens that case study, on first load and when clicked later
+  useEffect(() => {
+    const fromHash = () => {
+      const m = location.hash.match(/^#case-([a-z]+)$/);
+      if (m && caseStudies[m[1]]) setStudy({ open: true, slug: m[1], x: window.innerWidth / 2, y: window.innerHeight / 2 });
+    };
+    fromHash();
+    window.addEventListener('hashchange', fromHash);
+    return () => window.removeEventListener('hashchange', fromHash);
+  }, []);
 
   // Ctrl K / Cmd K (or "/" outside a text field) opens the search, unless another full screen page is open
   useEffect(() => {
@@ -87,6 +105,7 @@ export default function App() {
         <About />
         <Skills onOpenGallery={openGallery} />
         <Projects onOpenStudy={openStudy} />
+        <Timeline onOpenStudy={openStudy} />
         <Basketball onOpenGallery={openGallery} />
         <Contact />
       </main>

@@ -85,8 +85,8 @@ export const work = [
 export const contacts = [
   { label: 'Email me', sub: 'oleyonelson88@gmail.com', href: 'mailto:oleyonelson88@gmail.com', aria: 'Email', icon: 'email' },
   { label: 'WhatsApp', sub: '+250 796 696 874', href: 'https://wa.me/250796696874', aria: 'WhatsApp', icon: 'whatsapp', ext: true, wa: true },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/', aria: 'LinkedIn', icon: 'linkedin', ext: true },
-  { label: 'GitHub', href: 'https://github.com/', aria: 'GitHub', icon: 'github', ext: true },
+  { label: 'LinkedIn', href: '' /* paste your LinkedIn profile link here to show this row */, aria: 'LinkedIn', icon: 'linkedin', ext: true },
+  { label: 'GitHub', href: '' /* paste your GitHub profile link here to show this row */, aria: 'GitHub', icon: 'github', ext: true },
   { label: 'Instagram', sub: '@showtimeyeyo', href: 'https://www.instagram.com/showtimeyeyo/?utm_source=ig_web_button_share_sheet', aria: 'Instagram', icon: 'instagram', ext: true },
   { label: 'Discord', href: 'https://discord.com/users/1245124336944152686', aria: 'Discord', icon: 'discord', ext: true },
 ];
@@ -178,3 +178,51 @@ export const caseStudies = {
 };
 
 export const caseOrder = ['tcc', 'sobanukirwa', 'muraho', 'portfolio'];
+
+// Journey timeline. Order is top to bottom. Edit the words, add a "when" (for example '2026') or an "img" key freely.
+// img is the name of a photo in src/assets/gallery or src/assets/community, without .jpg. slug opens a case study.
+export const journey = [
+  {
+    tag: 'Where it started',
+    title: 'Studying computer science',
+    text: 'Learning how things work, and picking up JavaScript, Python, Java, HTML and CSS along the way.',
+  },
+  {
+    tag: 'On the court',
+    title: 'Playing professional basketball',
+    text: 'For the University of Kigali men’s team in the Rwanda Versity League and D2. The discipline and teamwork carry straight into how I build.',
+    img: 'basketball-6',
+    alt: 'Two players pose together inside an arena',
+  },
+  {
+    tag: 'Community',
+    title: 'Joining the communities',
+    text: 'Open Source Kigali, Google Student Developers and MLH. Learning in public, next to people who love building.',
+    img: 'community-3',
+    alt: 'Open Source Kigali community members gathered outside a building next to the community banner',
+  },
+  {
+    tag: 'Hackathon',
+    title: 'Building Muraho Live',
+    text: 'A real time voice interface in English and Kinyarwanda for everyday life in Kigali, built in a hackathon.',
+    slug: 'muraho',
+  },
+  {
+    tag: 'Hack Day · 2026',
+    title: 'Sobanukirwa',
+    text: 'An open source web app that explains Rwandan legal and administrative documents in plain language, made for Hacktoberfest Hack Day Kigali 2026.',
+    slug: 'sobanukirwa',
+  },
+  {
+    tag: 'Product design',
+    title: 'Designing The Canadian Chef app',
+    text: 'A food ordering app built around a real restaurant’s menus, prices and brand.',
+    slug: 'tcc',
+  },
+  {
+    tag: 'Now',
+    title: 'This portfolio, and whatever comes next',
+    text: 'Designing and coding my own site, and always looking for the next thing worth building.',
+    slug: 'portfolio',
+  },
+];

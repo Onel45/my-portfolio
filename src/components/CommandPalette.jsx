@@ -23,6 +23,7 @@ export default function CommandPalette({ open, onClose, onOpenStudy, onOpenGalle
     navLinks.forEach(([text, href]) => out.push({
       id: 'go-' + text, group: 'Go to', label: text.charAt(0) + text.slice(1).toLowerCase(), hint: 'Section', keys: text, run: go(href),
     }));
+    out.push({ id: 'go-journey', group: 'Go to', label: 'Journey', hint: 'Section', keys: 'journey timeline story how i got here', run: go('#journey') });
     caseOrder.forEach((slug) => {
       const s = caseStudies[slug];
       out.push({

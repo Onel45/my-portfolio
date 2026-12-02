@@ -22,7 +22,7 @@ export default function Nav({ onOpenSearch }) {
     <>
       <nav className="nav">
         <a className="brand" href="#home">
-          <span className="brand-mark"><img src={BASE + 'martin.jpg'} alt="Oleyo Nelson" /></span> OLEYO NELSON
+          <span className="brand-mark"><img src={BASE + 'martin.jpg'} alt="" /></span> OLEYO NELSON
         </a>
         <div className="nav-links">
           {navLinks.map(([text, href]) => <a key={text} href={href}>{text}</a>)}
