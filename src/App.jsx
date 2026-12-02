@@ -10,7 +10,6 @@ import Basketball from './components/Basketball.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import Gallery from './components/Gallery.jsx';
-import Timeline from './components/Timeline.jsx';
 import CaseStudy from './components/CaseStudy.jsx';
 import { caseStudies } from './data.js';
 import CommandPalette from './components/CommandPalette.jsx';
@@ -105,7 +104,6 @@ export default function App() {
         <About />
         <Skills onOpenGallery={openGallery} />
         <Projects onOpenStudy={openStudy} />
-        <Timeline onOpenStudy={openStudy} />
         <Basketball onOpenGallery={openGallery} />
         <Contact />
       </main>
