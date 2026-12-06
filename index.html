@@ -60,6 +60,12 @@
 
     <!-- Start fetching the big home page photo straight away -->
     <link rel="preload" as="image" href="/nice1.jpg" fetchpriority="high">
+    <!-- Keep the plain-text fallback for crawlers and no-JS visitors, but never flash it before the intro -->
+    <style>
+        html { background: #0b1512; }
+        #root > main { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    </style>
+    <noscript><style>#root > main { position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal; }</style></noscript>
 </head>
 
 <body style="background:#0b1512">
