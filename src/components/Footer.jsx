@@ -10,7 +10,6 @@ export default function Footer() {
         <a href="#case-sobanukirwa">Sobanukirwa</a>
         <a href="#case-muraho">Muraho Live</a>
       </nav>
-      <span>DESIGNED WITH INTENTION · BUILT TO GROW ↗</span>
     </footer>
   );
 }

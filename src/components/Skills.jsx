@@ -28,7 +28,7 @@ export default function Skills({ onOpenGallery }) {
       <div className="wrap">
         <Reveal className="section-head">
           <div><h2>Skills &amp;<br />interests.</h2></div>
-          <p className="section-intro">A mix of technical learning and the mindset I build on the court:
+          <p className="section-intro">A mix of technical skill and the mindset I build on the court:
             consistency, teamwork, and the courage to keep improving.</p>
         </Reveal>
         <div className="swipe-hint mono">SWIPE SIDEWAYS</div>

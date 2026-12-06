@@ -25,19 +25,18 @@ export default function Hero() {
     <header className="hero" id="home" ref={ref}>
       <div className="hero-bg" style={{ '--hero-img': `url(${HERO_IMG})` }} />
       <div className="hero-content">
-        <div className="eyebrow mono">Computer Science · UI/UX Design · Basketball · Big Ideas</div>
+        <div className="eyebrow mono">Software Developer · Pro Basketball Player</div>
         <h1>
           <span className="hl hl-1">I BUILD</span>
           <span className="hl hl-2 accent">DIGITAL</span>
           <span className="hl hl-3 outline">FUTURES.</span>
         </h1>
         <div className="hero-bottom">
-          <p className="hero-desc">I'm Oleyo Nelson. a curious mind, aspiring software developer, and basketball
-            player. I turn ideas into experiences and keep pushing toward the next level.</p>
+          <p className="hero-desc">I'm Oleyo Nelson, a software developer who also plays
+            professional basketball. I turn ideas into products people use and keep pushing toward the next level.</p>
           <a className="scroll-cue mono" href="#about"><span><b>↓</b></span> SCROLL TO EXPLORE</a>
         </div>
       </div>
-      <div className="hero-index mono">PORTFOLIO 2026</div>
     </header>
   );
 }

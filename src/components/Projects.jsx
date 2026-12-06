@@ -21,7 +21,7 @@ export default function Projects({ onOpenStudy }) {
       <div className="wrap">
         <Reveal className="section-head">
           <div><h2>Ideas in<br />progress.</h2></div>
-          <p className="section-intro">A portfolio is a work in progress. just like me. Here are the kinds of
+          <p className="section-intro">A portfolio is always a work in progress, and so am I. Here are the kinds of
             projects and experiences I’m building toward.</p>
         </Reveal>
 

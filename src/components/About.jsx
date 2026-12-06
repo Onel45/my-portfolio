@@ -41,8 +41,8 @@ export default function About() {
           </div>
           <div className="tab-panels">
             <p className={'about-copy tab-panel' + (tab === 'dev' ? ' active' : '')} role="tabpanel" id="p-dev" aria-labelledby="t-dev" hidden={tab !== 'dev'}>
-              I’m <strong>Oleyo Nelson</strong>, a Computer Science student with a passion for technology and
-              creativity. I enjoy building practical digital experiences and finding new ways to solve problems.</p>
+              I’m <strong>Oleyo Nelson</strong>, a software developer with a passion for technology and
+              creativity. I build practical digital products and look for new ways to solve real problems.</p>
             <p className={'about-copy tab-panel' + (tab === 'ath' ? ' active' : '')} role="tabpanel" id="p-ath" aria-labelledby="t-ath" hidden={tab !== 'ath'}>
               Away from the screen, I play <strong>professional basketball</strong> for the University of Kigali men’s
               team in the Rwanda Versity League and D2. The court taught me to show up, trust the team, and keep improving.</p>
@@ -58,30 +58,26 @@ export default function About() {
         </Reveal>
 
         <Reveal className="about-visual">
-          <div className="orbit" />
-          <div className="chips" aria-hidden="true">
-            <span className="chip c1"><em>JS</em></span>
-            <span className="chip c2"><em>CSS</em></span>
-            <span className="chip c3"><em>PY</em></span>
-            <span className="chip c4"><em>JAVA</em></span>
-          </div>
           <div className="visual-card" ref={card} onPointerMove={tilt} onPointerLeave={untilt}>
+            <span className="pc-slot" aria-hidden="true" />
             <div className="pc-photo">
               <img src={portrait} alt="Oleyo Nelson" draggable="false" />
-              <span className="pc-status mono"><i />Available for connections</span>
             </div>
-            <div className="pc-info">
-              <div className="pc-role mono">Creative Developer</div>
+            <div className="pc-panel">
+              <div className="pc-head">
+                <div className="pc-role mono">Developer ID</div>
+                <span className="pc-mark mono">ON</span>
+              </div>
               <div className="big-code">Oleyo Nelson</div>
-              <div className="pc-sub">Computer Science student</div>
-            </div>
-            <div className="pc-langs" aria-hidden="true">
-              <span>JavaScript</span><span>Python</span><span>Java</span><span>HTML</span><span>CSS</span>
-            </div>
-            <div className="pc-facts">
-              <div><strong>5</strong><span className="mono">Languages</span></div>
-              <div><strong>3</strong><span className="mono">Projects</span></div>
-              <div><strong>3</strong><span className="mono">Communities</span></div>
+              <div className="pc-sub">Software Developer · Pro Basketball Player</div>
+              <div className="pc-langs" aria-hidden="true">
+                <span>JavaScript</span><span>Python</span><span>Java</span><span>HTML</span><span>CSS</span>
+              </div>
+              <div className="pc-facts">
+                <div><strong>5</strong><span className="mono">Languages</span></div>
+                <div><strong>3</strong><span className="mono">Projects</span></div>
+                <div><strong>3</strong><span className="mono">Communities</span></div>
+              </div>
             </div>
           </div>
         </Reveal>

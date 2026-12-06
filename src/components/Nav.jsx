@@ -50,7 +50,7 @@ export default function Nav({ onOpenSearch }) {
           </div>
           <div className="menu-foot">
             <a href="mailto:oleyonelson88@gmail.com">oleyonelson88@gmail.com</a>
-            <a href="https://wa.me/250796696874" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://wa.me/211927671652" target="_blank" rel="noopener">WhatsApp</a>
             <a href="https://www.instagram.com/showtimeyeyo/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener">Instagram</a>
             <a href="https://discord.com/users/1245124336944152686" target="_blank" rel="noopener">Discord</a>
           </div>

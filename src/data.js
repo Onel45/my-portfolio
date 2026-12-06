@@ -3,7 +3,7 @@ export const navLinks = [
 ];
 
 export const skills = [
-  { title: 'Programming', text: 'Building a strong foundation in computer science and software development.' },
+  { title: 'Programming', text: 'Writing clean, dependable software for the web, from interface to backend.' },
   { title: 'Web Experiences', text: 'Exploring clean interfaces, responsive layouts, and interactive websites.' },
   { title: 'UI/UX Design', text: 'Designing clear, intuitive interfaces and experiences that feel good to use.' },
   { title: 'Problem Solving', text: 'Breaking big challenges into smaller, practical steps.' },
@@ -84,9 +84,9 @@ export const work = [
 // LinkedIn and GitHub still point to the generic home pages: replace with your profile URLs.
 export const contacts = [
   { label: 'Email me', sub: 'oleyonelson88@gmail.com', href: 'mailto:oleyonelson88@gmail.com', aria: 'Email', icon: 'email' },
-  { label: 'WhatsApp', sub: '+250 796 696 874', href: 'https://wa.me/250796696874', aria: 'WhatsApp', icon: 'whatsapp', ext: true, wa: true },
+  { label: 'WhatsApp', sub: '+211 927 671 652', href: 'https://wa.me/211927671652', aria: 'WhatsApp', icon: 'whatsapp', ext: true, wa: true },
   { label: 'LinkedIn', href: '' /* paste your LinkedIn profile link here to show this row */, aria: 'LinkedIn', icon: 'linkedin', ext: true },
-  { label: 'GitHub', href: '' /* paste your GitHub profile link here to show this row */, aria: 'GitHub', icon: 'github', ext: true },
+  { label: 'GitHub', sub: 'github.com/Onel45', href: 'https://github.com/Onel45', aria: 'GitHub', icon: 'github', ext: true },
   { label: 'Instagram', sub: '@showtimeyeyo', href: 'https://www.instagram.com/showtimeyeyo/?utm_source=ig_web_button_share_sheet', aria: 'Instagram', icon: 'instagram', ext: true },
   { label: 'Discord', href: 'https://discord.com/users/1245124336944152686', aria: 'Discord', icon: 'discord', ext: true },
 ];
@@ -178,3 +178,12 @@ export const caseStudies = {
 };
 
 export const caseOrder = ['tcc', 'sobanukirwa', 'muraho', 'portfolio'];
+
+export const tools = [
+  { group: 'Languages', items: ['JavaScript', 'Python', 'Java', 'HTML', 'CSS'] },
+  { group: 'Frameworks and build', items: ['React', 'Vite', 'Node.js', 'npm', 'Tailwind CSS', 'Express', 'Next.js'] },
+  { group: 'Design', items: ['Figma', 'Canva', 'Adobe Photoshop'] },
+  { group: 'Workflow and hosting', items: ['Git', 'GitHub', 'Vercel', 'VS Code', 'Netlify', 'Postman', 'Linux'] },
+  { group: 'Data and backend', items: ['MySQL', 'Firebase', 'Supabase', 'REST APIs'] },
+  { group: 'Productivity', items: ['Notion', 'Google Workspace', 'Slack', 'Trello'] },
+];
