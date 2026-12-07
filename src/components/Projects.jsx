@@ -6,11 +6,11 @@ const shots = import.meta.glob('../assets/community/*.jpg', { eager: true, impor
 const BASE = import.meta.env.BASE_URL;
 const slides = [
   { src: BASE + 'me.jpg', caption: 'Oleyo Nelson', alt: 'Oleyo Nelson' },
+  { n: 4, caption: 'Hack Day with Major League Hacking', alt: 'Participants working on laptops at a Major League Hacking hack day while a teammate helps on a screen' },
   { n: 1, caption: 'Community meetup', alt: 'A large group of developers posing together at an Open Source Kigali meetup' },
+  { n: 5, caption: 'Building together at ALX', alt: 'Developers focused on their laptops during a hack day at the ALX space' },
   { n: 2, caption: 'Talk on WikiSuite', alt: 'A speaker presenting WikiSuite at an Open Source Kigali session' },
   { n: 3, caption: 'Group photo', alt: 'Open Source Kigali community members gathered outside a building next to the community banner' },
-  { n: 4, caption: 'Hack Day with Major League Hacking', alt: 'Participants working on laptops at a Major League Hacking hack day while a teammate helps on a screen' },
-  { n: 5, caption: 'Building together at ALX', alt: 'Developers focused on their laptops during a hack day at the ALX space' },
 ].map((s) => (s.n ? { ...s, src: shots['../assets/community/community-' + s.n + '.jpg'] } : s));
 
 function TagLink({ text, href, ext }) {
