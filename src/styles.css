@@ -3212,3 +3212,5 @@ footer { align-items: center; }
 
 /* iOS draws arrow characters as colour emoji; force plain text arrows */
 html { font-variant-emoji: text; }
+
+.pc-role::before { content: none; }
