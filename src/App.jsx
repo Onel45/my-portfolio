@@ -5,6 +5,7 @@ import Nav from './components/Nav.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
 import Skills from './components/Skills.jsx';
+import WhatIBuild from './components/WhatIBuild.jsx';
 import Tools from './components/Tools.jsx';
 import Projects from './components/Projects.jsx';
 import Basketball from './components/Basketball.jsx';
@@ -104,6 +105,7 @@ export default function App() {
       <main>
         <About />
         <Skills onOpenGallery={openGallery} />
+        <WhatIBuild />
         <Tools />
         <Projects onOpenStudy={openStudy} />
         <Basketball onOpenGallery={openGallery} />

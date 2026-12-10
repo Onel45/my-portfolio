@@ -3214,3 +3214,42 @@ footer { align-items: center; }
 html { font-variant-emoji: text; }
 
 .pc-role::before { content: none; }
+
+/* What I build */
+.build { background: #0b1512; color: #f1f6f3; }
+.build-head { text-align: center; max-width: 720px; margin: 0 auto 64px; }
+.build-head h2 { font-size: clamp(2.6rem, 6.5vw, 5rem); font-weight: 800; letter-spacing: -.04em; line-height: 1; color: #f1f6f3; }
+.build-head h2 span { color: var(--accent); }
+.build-head p { margin-top: 22px; color: #9fb2a9; line-height: 1.75; font-size: 1.05rem; }
+.build-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+.build-card {
+    display: flex; flex-direction: column; padding: 34px 30px 30px; border-radius: 28px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, .015));
+    border: 1px solid rgba(255, 255, 255, .1);
+    transition: transform .35s, border-color .35s, background .35s;
+}
+.build-card:hover { transform: translateY(-6px); border-color: rgba(61, 220, 151, .45); background: linear-gradient(180deg, rgba(61, 220, 151, .08), rgba(255, 255, 255, .02)); }
+.build-icon { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: 28px; color: var(--accent); background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); border-radius: 16px; }
+.build-card h3 { font-size: 1.65rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: #f1f6f3; }
+.build-text { margin-top: 14px; color: #9fb2a9; line-height: 1.7; font-size: .98rem; }
+.build-points { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 14px; flex: 1; align-content: start; }
+.build-points li { display: flex; gap: 12px; align-items: flex-start; color: #e4ede8; line-height: 1.45; font-size: .98rem; }
+.build-points svg { flex: none; margin-top: 3px; color: var(--accent); }
+.build-stack { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .1); }
+.build-stack span { padding: 8px 16px; font-size: .82rem; font-weight: 600; color: #cfe0d6; border: 1px solid rgba(255, 255, 255, .14); border-radius: 999px; background: rgba(255, 255, 255, .03); }
+.tools { border-top: 1px solid rgba(255, 255, 255, .08); }
+@media (max-width: 1000px) { .build-grid { grid-template-columns: 1fr; max-width: 620px; margin: 0 auto; } .build-head { margin-bottom: 44px; } }
+@media (max-width: 520px) { .build-card { padding: 28px 22px 24px; border-radius: 24px; } .build-card h3 { font-size: 1.45rem; } }
+
+.build-stack { min-height: 118px; align-content: flex-start; box-sizing: content-box; margin-top: auto; }
+.build-points { flex: none; margin-bottom: 28px; }
+
+/* What I build: logos in the pills and realistic icon tiles */
+.build-stack span { display: inline-flex; align-items: center; gap: 8px; }
+.build-stack span img { width: 16px; height: 16px; object-fit: contain; }
+.build-icon { width: 68px; height: 68px; color: inherit; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); box-shadow: 0 10px 24px -12px rgba(0, 0, 0, .8); }
+.build-icon svg { filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .45)); }
+.build-icon { width: 72px; height: 72px; }
+
+.build-card { border-radius: 0; }
+@media (max-width: 520px) { .build-card { border-radius: 0; } }

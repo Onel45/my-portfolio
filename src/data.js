@@ -187,3 +187,24 @@ export const tools = [
   { group: 'Data and backend', items: ['MySQL', 'Firebase', 'Supabase', 'REST APIs'] },
   { group: 'Productivity', items: ['Notion', 'Google Workspace', 'Slack', 'Trello'] },
 ];
+
+export const whatIBuild = [
+  {
+    icon: 'web', title: 'Web Development',
+    text: 'Fast, responsive websites and web apps, taken from the first sketch all the way to a live launch.',
+    points: ['Quick to load and smooth to use', 'Looks right on every phone, tablet and laptop', 'Clean code that is easy to maintain and grow'],
+    stack: ['React', 'Vite', 'JavaScript', 'HTML', 'CSS'],
+  },
+  {
+    icon: 'server', title: 'Backend and Databases',
+    text: 'The systems behind the screen: the logic, APIs and data that stay safe, organized and always available.',
+    points: ['Secure sign in and protected user data', 'Reliable APIs that connect your apps and services', 'Well structured databases built for steady growth'],
+    stack: ['Python', 'Java', 'Node.js', 'MySQL'],
+  },
+  {
+    icon: 'design', title: 'UI/UX and Product Design',
+    text: 'Interfaces that feel clear and natural, so people can get things done without thinking twice.',
+    points: ['Simple navigation that guides every visit', 'Accessible design with strong contrast and readable text', 'Polished details that make a product feel finished'],
+    stack: ['Figma', 'UI Design', 'Prototyping', 'Accessibility'],
+  },
+];
