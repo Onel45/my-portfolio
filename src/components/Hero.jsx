@@ -34,7 +34,7 @@ export default function Hero() {
         <div className="hero-bottom">
           <p className="hero-desc">I'm Oleyo Nelson, a software developer who also plays
             professional basketball. I turn ideas into products people use and keep pushing toward the next level.</p>
-          <a className="scroll-cue mono" href="#about"><span><b>↓</b></span> SCROLL TO EXPLORE</a>
+          <a className="scroll-cue mono" href="#build"><span><b>↓</b></span> SCROLL TO EXPLORE</a>
         </div>
       </div>
     </header>

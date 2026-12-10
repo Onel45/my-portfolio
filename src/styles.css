@@ -3253,3 +3253,9 @@ html { font-variant-emoji: text; }
 
 .build-card { border-radius: 0; }
 @media (max-width: 520px) { .build-card { border-radius: 0; } }
+
+.eyebrow::before { content: none; }
+
+/* What I build now follows the hero: lift it slightly from the dark sections around it */
+.build { background: #0e1c17; border-top: 1px solid rgba(255, 255, 255, .08); border-bottom: 1px solid rgba(255, 255, 255, .08); }
+.tools { border-top: 0; }
