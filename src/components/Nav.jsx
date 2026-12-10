@@ -26,7 +26,7 @@ export default function Nav({ onOpenSearch }) {
         </a>
         <div className="nav-links">
           {navLinks.map(([text, href]) => <a key={text} href={href}>{text}</a>)}
-          <a className="nav-cta" href="#contact">LET'S CONNECT ↗</a>
+          <a className="nav-cta" href="#contact">LET'S CONNECT ↗︎</a>
           <button className="menu-btn nav-search" type="button" onClick={onOpenSearch} aria-label={'Search the site (' + (mac ? 'Command K' : 'Control K') + ')'}>
             <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z" fill="currentColor" /></svg>
             <span className="ns-text">SEARCH</span><kbd className="mono">{mac ? '⌘K' : 'Ctrl K'}</kbd>

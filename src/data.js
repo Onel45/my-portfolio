@@ -19,16 +19,16 @@ export const languages = [
 ];
 
 export const communityTags = [
-  { text: 'OPEN SOURCE KIGALI ↗', href: 'https://guild.host/open-source-kigali', ext: true },
-  { text: 'GOOGLE STUDENT DEVELOPERS ↗', href: 'https://gdsc.community.dev/', ext: true },
-  { text: 'MAJOR LEAGUE HACKING (MLH) ↗', href: 'https://mlh.com/about', ext: true },
-  { text: 'CONNECT WITH ME ↗', href: '#contact' },
+  { text: 'OPEN SOURCE KIGALI ↗︎', href: 'https://guild.host/open-source-kigali', ext: true },
+  { text: 'GOOGLE STUDENT DEVELOPERS ↗︎', href: 'https://gdsc.community.dev/', ext: true },
+  { text: 'MAJOR LEAGUE HACKING (MLH) ↗︎', href: 'https://mlh.com/about', ext: true },
+  { text: 'CONNECT WITH ME ↗︎', href: '#contact' },
 ];
 
 export const playgroundTags = [
-  { text: 'COMPUTER SCIENCE ↗', href: '#about' },
-  { text: 'EXPERIMENTS ↗', href: '#my-work' },
-  { text: 'LEARNING ↗', href: '#skills' },
+  { text: 'COMPUTER SCIENCE ↗︎', href: '#about' },
+  { text: 'EXPERIMENTS ↗︎', href: '#my-work' },
+  { text: 'LEARNING ↗︎', href: '#skills' },
 ];
 
 export const work = [
@@ -65,7 +65,7 @@ export const work = [
       'Transcribes only when active, and personal audio is not stored',
     ],
     tags: ['HACKATHON', 'KINYARWANDA', 'VOICE'],
-    link: { text: 'OPEN MURAHO LIVE ↗', href: 'https://muraho-live.apps.thalesops.com/', ext: true },
+    link: { text: 'OPEN MURAHO LIVE ↗︎', href: 'https://muraho-live.apps.thalesops.com/', ext: true },
   },
   {
     slug: 'portfolio',
@@ -77,7 +77,7 @@ export const work = [
       'Direct contact links to WhatsApp, Instagram, Discord and email',
     ],
     tags: ['REACT', 'JAVASCRIPT', 'CSS'],
-    link: { text: 'GET IN TOUCH ↗', href: '#contact' },
+    link: { text: 'GET IN TOUCH ↗︎', href: '#contact' },
   },
 ];
 
@@ -155,7 +155,7 @@ export const caseStudies = {
       { t: 'Respects privacy', d: 'It transcribes only while active, and personal audio is not stored.' },
     ],
     stack: ['HACKATHON', 'KINYARWANDA', 'VOICE'],
-    links: [{ text: 'OPEN MURAHO LIVE ↗', href: 'https://muraho-live.apps.thalesops.com/', ext: true }],
+    links: [{ text: 'OPEN MURAHO LIVE ↗︎', href: 'https://muraho-live.apps.thalesops.com/', ext: true }],
   },
   portfolio: {
     slug: 'portfolio',
@@ -173,7 +173,7 @@ export const caseStudies = {
       { t: 'Local fonts', d: 'The fonts are bundled with the site, so nothing loads from outside.' },
     ],
     stack: ['REACT', 'VITE', 'JAVASCRIPT', 'CSS'],
-    links: [{ text: 'GET IN TOUCH ↗', href: '#contact' }],
+    links: [{ text: 'GET IN TOUCH ↗︎', href: '#contact' }],
   },
 };
 

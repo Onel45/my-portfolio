@@ -40,7 +40,7 @@ export default function Skills({ onOpenGallery }) {
               onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onOpenGallery(e); } }}>
               <h3>{s2.title}</h3>
               <p>{s2.text}</p>
-              <span className="skill-more">View photos ↗</span>
+              <span className="skill-more">View photos ↗︎</span>
             </Reveal>
           ) : (
             <Reveal as="article" className="skill" key={s2.title}>

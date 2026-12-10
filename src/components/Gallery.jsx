@@ -65,7 +65,7 @@ export default function Gallery({ open, origin, onClose }) {
                 <Reveal className="g-item" key={ph.file}>
                   <button className="g-btn" type="button" data-cursor="VIEW" aria-label={`${ph.caption}: view full size`} onClick={() => setLb(i)}>
                     <span className="g-frame"><img src={ph.src} alt={ph.alt} loading="lazy" /></span>
-                    <span className="g-cap">{ph.caption} <i aria-hidden="true">↗</i></span>
+                    <span className="g-cap">{ph.caption} <i aria-hidden="true">↗︎</i></span>
                   </button>
                 </Reveal>
               ))}
@@ -74,7 +74,7 @@ export default function Gallery({ open, origin, onClose }) {
 
           <Reveal className="gallery-end">
             <h2>Think like a builder.<br />Play like a teammate.</h2>
-            <button className="cta" type="button" onClick={onClose}>BACK TO PORTFOLIO ↗</button>
+            <button className="cta" type="button" onClick={onClose}>BACK TO PORTFOLIO ↗︎</button>
           </Reveal>
         </div>
         )}

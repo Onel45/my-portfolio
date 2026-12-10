@@ -44,7 +44,6 @@ export default function Slideshow({ slides }) {
             className={k === i ? 'on' : ''} onClick={() => setI(k)} />
         ))}
       </div>
-      <div className="ss-count mono" aria-hidden="true">{String(i + 1).padStart(2, '0')} / {String(n).padStart(2, '0')}</div>
     </div>
   );
 }

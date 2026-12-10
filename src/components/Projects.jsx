@@ -34,7 +34,7 @@ export default function Projects({ onOpenStudy }) {
               <span className="image-tag">COMMUNITY</span>
             </div>
             <div className="project-body">
-              <div className="project-top"><h3>Communities</h3><span className="project-arrow">↗</span></div>
+              <div className="project-top"><h3>Communities</h3><span className="project-arrow">↗︎</span></div>
               <p>The communities I learn, build and grow with, surrounded by people who love technology
                 and sharing what they know.</p>
               <div className="tags">{communityTags.map((t) => <TagLink key={t.text} {...t} />)}</div>
@@ -51,7 +51,7 @@ export default function Projects({ onOpenStudy }) {
               <span className="image-tag">IN DEVELOPMENT</span>
             </div>
             <div className="project-body">
-              <div className="project-top"><h3>Developer Playground</h3><span className="project-arrow">↗</span></div>
+              <div className="project-top"><h3>Developer Playground</h3><span className="project-arrow">↗︎</span></div>
               <p>A space for experiments, small coding projects, and the lessons learned while becoming a
                 better developer.</p>
               <div className="tags">{playgroundTags.map((t) => <TagLink key={t.text} {...t} />)}</div>
@@ -74,7 +74,7 @@ export default function Projects({ onOpenStudy }) {
                   {w.link && <TagLink {...w.link} />}
                 </div>
                 <button type="button" className="work-more" data-cursor="READ" onClick={(e) => onOpenStudy(w.slug, e)}>
-                  READ THE CASE STUDY <span aria-hidden="true">↗</span>
+                  READ THE CASE STUDY <span aria-hidden="true">↗︎</span>
                 </button>
               </article>
             ))}

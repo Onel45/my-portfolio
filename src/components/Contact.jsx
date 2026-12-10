@@ -20,7 +20,7 @@ export default function Contact() {
                 <path d={iconPaths[c.icon]} />
               </svg>
               <span>{c.label}{c.sub && <small>{c.sub}</small>}</span>
-              <span className="arrow">↗</span>
+              <span className="arrow">↗︎</span>
             </a>
           ))}
         </Reveal>

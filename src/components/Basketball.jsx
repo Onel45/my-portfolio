@@ -9,8 +9,8 @@ export default function Basketball({ onOpenGallery }) {
           <p className="bb-line">I play professional basketball for the University of Kigali men’s team in the Rwanda Versity League and D2.</p>
         </div>
         <div className="cta-row">
-          <button className="cta" type="button" data-cursor="VIEW" onClick={onOpenGallery}>SEE THE PHOTOS ↗</button>
-          <a className="cta" href="#contact">LET'S TALK BASKETBALL ↗</a>
+          <button className="cta" type="button" data-cursor="VIEW" onClick={onOpenGallery}>SEE THE PHOTOS ↗︎</button>
+          <a className="cta" href="#contact">LET'S TALK BASKETBALL ↗︎</a>
         </div>
       </Reveal>
     </section>
