@@ -41,14 +41,11 @@ export default function About() {
           </div>
           <div className="tab-panels">
             <p className={'about-copy tab-panel' + (tab === 'dev' ? ' active' : '')} role="tabpanel" id="p-dev" aria-labelledby="t-dev" hidden={tab !== 'dev'}>
-              I’m <strong>Oleyo Nelson</strong>, a software developer with a passion for technology and
-              creativity. I build practical digital products and look for new ways to solve real problems.</p>
+              I’m <strong>Oleyo Nelson</strong>, a software developer who builds practical, user focused digital products. I work across the stack, from React interfaces to backend services and databases, and I care about code that is clean, secure and easy to maintain. Outside my own projects, I take part in developer communities such as Open Source Kigali and Major League Hacking.</p>
             <p className={'about-copy tab-panel' + (tab === 'ath' ? ' active' : '')} role="tabpanel" id="p-ath" aria-labelledby="t-ath" hidden={tab !== 'ath'}>
-              Away from the screen, I play <strong>professional basketball</strong> for the University of Kigali men’s
-              team in the Rwanda Versity League and D2. The court taught me to show up, trust the team, and keep improving.</p>
+              Away from the screen, I play <strong>professional basketball</strong> for the University of Kigali men’s team in the Rwanda Versity League and D2. Competing at that level shaped how I work: I show up prepared, trust my teammates, take feedback seriously and keep raising my standard, habits that carry into every project I deliver.</p>
             <p className={'about-copy tab-panel' + (tab === 'lrn' ? ' active' : '')} role="tabpanel" id="p-lrn" aria-labelledby="t-lrn" hidden={tab !== 'lrn'}>
-              I enjoy <strong>learning how things work</strong>. Every project, community and experiment is
-              another step toward the next level.</p>
+              I enjoy <strong>learning how things work</strong> and turning that understanding into better work. Every project, hackathon and community session sharpens my skills, and I treat each one as a chance to build something more reliable, more accessible and more useful than the last.</p>
           </div>
           <div className="stats">
             <div className="stat"><strong>01</strong><span>Curious mindset</span></div>

@@ -32,8 +32,7 @@ export default function Hero() {
           <span className="hl hl-3 outline">FUTURES.</span>
         </h1>
         <div className="hero-bottom">
-          <p className="hero-desc">I'm Oleyo Nelson, a software developer who also plays
-            professional basketball. I turn ideas into products people use and keep pushing toward the next level.</p>
+          <p className="hero-desc">I&apos;m Oleyo Nelson, a software developer. I build scalable web applications, reliable backend systems, and intelligent digital products that solve real world problems. Off the screen, I play professional basketball for the University of Kigali, and I bring that same discipline and teamwork to everything I build.</p>
           <a className="scroll-cue mono" href="#build"><span><b>↓</b></span> SCROLL TO EXPLORE</a>
         </div>
       </div>
