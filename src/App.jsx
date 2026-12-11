@@ -103,9 +103,9 @@ export default function App() {
       <Nav onOpenSearch={() => setPalette(true)} />
       <Hero />
       <main>
-        <WhatIBuild />
         <About />
         <Skills onOpenGallery={openGallery} />
+        <WhatIBuild />
         <Tools />
         <Projects onOpenStudy={openStudy} />
         <Basketball onOpenGallery={openGallery} />
