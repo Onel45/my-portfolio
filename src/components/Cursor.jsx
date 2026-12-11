@@ -17,7 +17,7 @@ export default function Cursor() {
       x = e.clientX; y = e.clientY;
       document.documentElement.classList.add('cursor-on');
       d.style.transform = `translate3d(${x}px,${y}px,0)`;
-      const target = e.target.closest ? e.target.closest('a:not(.scroll-cue),button,[data-cursor]') : null;
+      const target = e.target.closest ? e.target.closest('a,button,[data-cursor]') : null;
       const label = target && target.getAttribute('data-cursor');
       r.classList.toggle('hover', !!target && !label);
       r.classList.toggle('label', !!label);

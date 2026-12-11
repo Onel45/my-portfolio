@@ -3260,3 +3260,7 @@ html { font-variant-emoji: text; }
 
 .hero-desc { max-width: 560px; }
 @media (max-width: 520px) { .hero-desc { max-width: none; } }
+
+/* Brand logo mark */
+.brand-mark { border-radius: 0; background: #000; }
+.brand-mark img { object-fit: contain; }
