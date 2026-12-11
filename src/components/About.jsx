@@ -32,7 +32,7 @@ export default function About() {
     <section className="section about" id="about">
       <div className="wrap about-grid">
         <Reveal>
-          <h2>Curiosity is<br />my <span style={{ color: 'var(--accent)' }}>superpower.</span></h2>
+          <h2>Building ideas.<br /><span style={{ color: 'var(--accent)' }}>Creating impact.</span></h2>
           <div className="about-tabs" role="tablist" aria-label="About Oleyo">
             {tabs.map((t) => (
               <button key={t.id} className={'tab' + (tab === t.id ? ' active' : '')} role="tab" id={'t-' + t.id}

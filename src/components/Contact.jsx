@@ -10,7 +10,7 @@ export default function Contact() {
           <h2>Have a good<br />idea? <span style={{ color: 'var(--accent)' }}>Let's talk.</span></h2>
           <p>Open to connecting with developers, creatives, basketball people, mentors, and anyone building
             something meaningful.</p>
-          <div className="contact-meta"><span>OLEYO NELSON</span><span>AVAILABLE FOR CONNECTIONS</span></div>
+          <div className="contact-meta"><span>AVAILABLE FOR CONNECTIONS</span></div>
         </Reveal>
         <Reveal>
           {contacts.filter((c) => c.href).map((c) => (
